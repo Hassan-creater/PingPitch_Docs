@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "f56fd30e-53f4-41b3-bba0-f3b7826e20fe",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\sequence-start-command-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\01-start-command.html",
+  "specification": {
+    "sha256": "5c70e311f7f697dba63bfdc87ef527234c3eae7142ad6a1bbc89ffc19a430d13",
+    "bytes": 4968
+  },
+  "artifact": {
+    "sha256": "ce0eccc88885aa74ddc174a45ad41e1bd8eef3d8d366d4d2bed15347718a4923",
+    "bytes": 940655
+  }
+}

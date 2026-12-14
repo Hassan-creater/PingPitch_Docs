@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a086ccee-563d-45ca-b481-7cf1d2194c88",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\workflow-stats-learner-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\08-stats-and-learner-loop.html",
+  "specification": {
+    "sha256": "9863ca0eddff3b94d53fc796dd8bc0c341fdb28bda28189e66bc4411ca2d0c27",
+    "bytes": 10481
+  },
+  "artifact": {
+    "sha256": "88241743ec0f52d5e75bf2667f79ca995f12c5cc7578ca0ad677c3690e836be9",
+    "bytes": 968088
+  }
+}

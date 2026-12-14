@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "45217f2d-ece2-4aa2-85b3-2a01d04ce09d",
+  "status": "current",
+  "command": "deliver",
+  "type": "lifecycle",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\lifecycle-approval-buttons-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\07-approval-buttons-lifecycle.html",
+  "specification": {
+    "sha256": "1eda2c7fd78f6ac73561852d3ff113f5b3baa4be31e2e717e8ab42c66c5a4b23",
+    "bytes": 7588
+  },
+  "artifact": {
+    "sha256": "1d4750410f827eb1d18123083d619ecb68677653c29a61f1d709a877313bb118",
+    "bytes": 954897
+  }
+}

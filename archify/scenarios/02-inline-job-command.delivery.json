@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "16b6fd91-5a20-4acc-9415-32a59de6e8f4",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\workflow-inline-job-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\02-inline-job-command.html",
+  "specification": {
+    "sha256": "d41028510985b4a084d8609fe7303b777a6966974d5c8b091d542d051ebe1de2",
+    "bytes": 11435
+  },
+  "artifact": {
+    "sha256": "b5967b65fe5e7498a0a51929ed6cb447ae2e611fc927e506ac18217a0054a3b0",
+    "bytes": 974649
+  }
+}

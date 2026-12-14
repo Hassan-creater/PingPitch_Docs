@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "7ebbbd09-3d8d-432d-9bad-9c0cd93bddce",
+  "status": "current",
+  "command": "deliver",
+  "type": "lifecycle",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\lifecycle-waiting-job-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\03-waiting-job-command.html",
+  "specification": {
+    "sha256": "40a6c02a3917c1a7667dfeda17581933aa00f259dcb367302f0752830d9b38a8",
+    "bytes": 6165
+  },
+  "artifact": {
+    "sha256": "361dc3d9a77d5596df063622e1e89ac0ccd0c96a6262323303b9036ab3d076d4",
+    "bytes": 946984
+  }
+}

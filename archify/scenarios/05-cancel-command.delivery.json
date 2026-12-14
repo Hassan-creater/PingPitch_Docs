@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "1c609a7c-ca7d-45b5-9c06-19bc7cd22c6c",
+  "status": "current",
+  "command": "deliver",
+  "type": "lifecycle",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\lifecycle-cancel-command-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\05-cancel-command.html",
+  "specification": {
+    "sha256": "007cfa15ccc259bc6aa345d515397c0d703d15886d41dd245ff682d5563a7299",
+    "bytes": 4766
+  },
+  "artifact": {
+    "sha256": "216dfbc8fe6da26975a9f26fa7a345e534b93308d38814e327f881587ec8a37b",
+    "bytes": 938930
+  }
+}

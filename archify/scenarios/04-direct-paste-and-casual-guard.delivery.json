@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a5b6327a-4df8-4db5-ab96-b16e0aa59c18",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\workflow-direct-paste-20261207-143000\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\scenarios\\04-direct-paste-and-casual-guard.html",
+  "specification": {
+    "sha256": "2a09ae42325c669e512d37f095ed6dbb62349677cd8b0cf475b0dbe148532d51",
+    "bytes": 9023
+  },
+  "artifact": {
+    "sha256": "137aad941e0b67d0f397bcfbdcfcadb81f745b2ca24db1b932a7ba6982fb015d",
+    "bytes": 963221
+  }
+}

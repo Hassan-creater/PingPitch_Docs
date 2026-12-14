@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "50e8ceaf-9c43-455d-9157-1c6ac2cd7b98",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\FREELANCER-PIPELINE\\.archify\\architecture-pingpitch-v1\\candidate.json",
+  "output": "D:\\FREELANCER-PIPELINE\\docs\\archify\\01-system-architecture.html",
+  "specification": {
+    "sha256": "5c08e0fe58544a532c2fb9f8623d922773b2a133c4922e7d449b22b1f44c61c2",
+    "bytes": 23844
+  },
+  "artifact": {
+    "sha256": "18c23d7702911fcbfcf52de7467276498182fd6be21c7a341c69de8fbce72d20",
+    "bytes": 1001574
+  }
+}
